@@ -1,0 +1,12 @@
+User: uniform
+Intent: None
+Bot: I'm here to help with MCA admissions. You can ask about: deadlines, eligibility, fees, programs, contact info, or installments.
+
+User: fees
+Intent: fees
+Bot: The total tuition fee is ₹1,20,000 per year. Scholarships are offered to the top 10% scorers.
+
+User: seminar
+Intent: events
+Bot: The institute conducts various events including technical seminars, workshops, cultural festivals, sports meets, and guest lectures throughout the year.
+
